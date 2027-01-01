@@ -2,7 +2,13 @@
   "symbol-whitelist" : [
     "null", "true", "false",
     "static", "self", "parent",
-    "array", "string", "int", "float", "bool", "iterable", "callable", "void", "object"
+    "array", "string", "int", "float", "bool", "iterable", "callable", "void", "object",
+    "Mammatus\\Cron\\Attributes\\Cron",
+    "Mammatus\\Cron\\Contracts\\Action",
+    "Mammatus\\Queue\\Attributes\\Consumer",
+    "Mammatus\\Queue\\Contracts\\Work",
+    "Mammatus\\Queue\\Contracts\\Worker",
+    "PHPUnit\\Framework\\TestCase"
   ],
   "php-core-extensions" : [
     "Core",

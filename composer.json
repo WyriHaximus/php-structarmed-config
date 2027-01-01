@@ -10,9 +10,14 @@
     ],
     "require": {
         "php": "^8.4",
-        "boundwize/structarmed": "^0.25.3"
+        "boundwize/structarmed": "^0.25.3",
+        "nikic/php-parser": "^5.10"
     },
     "require-dev": {
+        "mammatus/cron-attributes": "^2.0.1",
+        "mammatus/cron-contracts": "^1.0.1",
+        "mammatus/queue-attributes": "^0.2.0",
+        "mammatus/queue-contracts": "^0.1.0",
         "wyrihaximus/makefiles": "^0.16.4",
         "wyrihaximus/qa-tooling-wrapper": "^2.9.0",
         "wyrihaximus/rector-config": "^1.0.0"

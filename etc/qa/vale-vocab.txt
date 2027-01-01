@@ -3400,6 +3400,7 @@ substr_compare
 substr_count
 substr_replace
 subtargets
+superglobals
 suppress
 swoole_async_dns_lookup
 swoole_async_readfile

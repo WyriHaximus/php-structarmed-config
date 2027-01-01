@@ -1,0 +1,6 @@
+{
+  "name": "wyrihaximus/structarmed-config-fixture-without-mammatus",
+  "require": {
+    "php": "^8.4"
+  }
+}
