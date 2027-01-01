@@ -50,7 +50,7 @@ final class StructArmedConfigTest extends TestCase
     /** @param list<string> $expectedRuleKeys */
     #[Test]
     #[DataProvider('provideSources')]
-    public function configure(string $source, array $expectedRuleKeys): void
+    public function package(string $source, array $expectedRuleKeys): void
     {
         $packageRoot = sys_get_temp_dir() . '/structarmed-config-' . uniqid('', true);
         mkdir($packageRoot . '/src', 0777, true);
@@ -61,7 +61,7 @@ final class StructArmedConfigTest extends TestCase
                 $expectedRuleKeys,
                 array_map(
                     static fn (RuleViolation $violation): string => $violation->ruleKey,
-                    iterator_to_array(new Analyser($packageRoot)->analyse(StructArmedConfig::configure()), false),
+                    iterator_to_array(new Analyser($packageRoot)->analyse(StructArmedConfig::package()), false),
                 ),
             );
         } finally {

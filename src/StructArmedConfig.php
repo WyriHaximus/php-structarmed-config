@@ -13,7 +13,7 @@ final class StructArmedConfig
 {
     private const array SOURCE_PATHS = ['src/'];
 
-    public static function configure(): Architecture
+    public static function package(): Architecture
     {
         return Architecture::define()
             ->withPreset(Preset::SOLID(maxInterfaceMethodCount: 7, sourcePaths: self::SOURCE_PATHS))

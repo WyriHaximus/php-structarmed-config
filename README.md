@@ -28,7 +28,7 @@ declare(strict_types=1);
 
 use WyriHaximus\StructArmed\StructArmedConfig;
 
-return StructArmedConfig::configure();
+return StructArmedConfig::package();
 ```
 
 And check the package with:
@@ -40,7 +40,7 @@ vendor/bin/structarmed analyse --config=./etc/qa/structarmed.php
 It returns StructArmed's `Architecture`, so put what is specific to the package on top:
 
 ```php
-return StructArmedConfig::configure()
+return StructArmedConfig::package()
     ->skip(['kiss.method.max_length' => ['src/Generated/']]);
 ```
 
