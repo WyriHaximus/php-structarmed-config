@@ -10,5 +10,8 @@
     <file>../../src</file>
     <file>../../tests</file>
 
+    <!-- Fixtures hold the very code the rules exist to catch -->
+    <exclude-pattern>tests/Fixtures/*</exclude-pattern>
+
     <rule ref="WyriHaximus-OSS" />
 </ruleset>

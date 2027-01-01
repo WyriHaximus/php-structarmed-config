@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "60590a495889a5c6e05bdd9a23634012",
+    "content-hash": "50adf02511a1ce0cbd31b3434dc7b00e",
     "packages": [
         {
             "name": "boundwize/jsonrecast",
@@ -2699,6 +2699,230 @@
             },
             "time": "2025-10-30T08:46:55+00:00",
             "published-time": "2025-10-30T09:08:39+00:00"
+        },
+        {
+            "name": "mammatus/cron-attributes",
+            "version": "2.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/MammatusPHP/cron-attributes.git",
+                "reference": "b474cea1a53058b5bd58cc2e9edabd39ca3dc372"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/MammatusPHP/cron-attributes/zipball/b474cea1a53058b5bd58cc2e9edabd39ca3dc372",
+                "reference": "b474cea1a53058b5bd58cc2e9edabd39ca3dc372",
+                "shasum": ""
+            },
+            "require": {
+                "mammatus/kubernetes-contracts": "^1",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "wyrihaximus/test-utilities": "^6.0.10"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Mammatus\\Cron\\Attributes\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Cron attributes",
+            "support": {
+                "issues": "https://github.com/MammatusPHP/cron-attributes/issues",
+                "source": "https://github.com/MammatusPHP/cron-attributes/tree/2.0.1"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/WyriHaximus",
+                    "type": "github"
+                }
+            ],
+            "time": "2024-10-16T21:39:13+00:00",
+            "published-time": "2024-10-16T21:47:20+00:00"
+        },
+        {
+            "name": "mammatus/cron-contracts",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/MammatusPHP/cron-contracts.git",
+                "reference": "87e7fc12061d19b7348df42b8b2eec75bded9d72"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/MammatusPHP/cron-contracts/zipball/87e7fc12061d19b7348df42b8b2eec75bded9d72",
+                "reference": "87e7fc12061d19b7348df42b8b2eec75bded9d72",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "wyrihaximus/test-utilities": "^5.6"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Mammatus\\Cron\\Contracts\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Cron contracts",
+            "support": {
+                "issues": "https://github.com/MammatusPHP/cron-contracts/issues",
+                "source": "https://github.com/MammatusPHP/cron-contracts/tree/1.0.1"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/WyriHaximus",
+                    "type": "github"
+                }
+            ],
+            "time": "2024-03-23T14:37:16+00:00",
+            "published-time": "2024-03-23T14:43:20+00:00"
+        },
+        {
+            "name": "mammatus/kubernetes-contracts",
+            "version": "1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/MammatusPHP/kubernetes-contracts.git",
+                "reference": "3dce40c02dfef7e84bcf41a56232ad69fa82b3e0"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/MammatusPHP/kubernetes-contracts/zipball/3dce40c02dfef7e84bcf41a56232ad69fa82b3e0",
+                "reference": "3dce40c02dfef7e84bcf41a56232ad69fa82b3e0",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "wyrihaximus/test-utilities": "^6.0.10"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Mammatus\\Kubernetes\\Contracts\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Kubernetes contracts",
+            "support": {
+                "issues": "https://github.com/MammatusPHP/kubernetes-contracts/issues",
+                "source": "https://github.com/MammatusPHP/kubernetes-contracts/tree/1.1.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/WyriHaximus",
+                    "type": "github"
+                }
+            ],
+            "time": "2025-12-27T18:25:41+00:00",
+            "published-time": "2025-12-27T18:28:27+00:00"
+        },
+        {
+            "name": "mammatus/queue-attributes",
+            "version": "0.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/MammatusPHP/queue-attributes.git",
+                "reference": "34b0f144afe638b44108f144e448223a86a669af"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/MammatusPHP/queue-attributes/zipball/34b0f144afe638b44108f144e448223a86a669af",
+                "reference": "34b0f144afe638b44108f144e448223a86a669af",
+                "shasum": ""
+            },
+            "require": {
+                "mammatus/kubernetes-contracts": "^1.0.0",
+                "php": "^8.4"
+            },
+            "require-dev": {
+                "wyrihaximus/makefiles": "^0.16.3",
+                "wyrihaximus/test-utilities": "^14.10.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Mammatus\\Queue\\Attributes\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "🪆 Queue attributes",
+            "support": {
+                "issues": "https://github.com/MammatusPHP/queue-attributes/issues",
+                "source": "https://github.com/MammatusPHP/queue-attributes/tree/0.2.1"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/WyriHaximus",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-15T20:35:26+00:00",
+            "published-time": "2026-12-15T20:36:09+00:00"
+        },
+        {
+            "name": "mammatus/queue-contracts",
+            "version": "0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/MammatusPHP/queue-contracts.git",
+                "reference": "7878dc00949d54740b06051e3579e3eff93f2037"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/MammatusPHP/queue-contracts/zipball/7878dc00949d54740b06051e3579e3eff93f2037",
+                "reference": "7878dc00949d54740b06051e3579e3eff93f2037",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2",
+                "queue-interop/queue-interop": "^0.8.1"
+            },
+            "require-dev": {
+                "wyrihaximus/test-utilities": "^5.6"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Mammatus\\Queue\\Contracts\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "📜 Queue contracts",
+            "support": {
+                "issues": "https://github.com/MammatusPHP/queue-contracts/issues",
+                "source": "https://github.com/MammatusPHP/queue-contracts/tree/0.1.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/WyriHaximus",
+                    "type": "github"
+                }
+            ],
+            "time": "2025-05-29T20:00:40+00:00",
+            "published-time": "2025-09-23T19:03:00+00:00"
         },
         {
             "name": "marc-mabe/php-enum",
@@ -5938,6 +6162,58 @@
             },
             "time": "2024-09-11T13:17:53+00:00",
             "published-time": "2024-09-11T13:21:14+00:00"
+        },
+        {
+            "name": "queue-interop/queue-interop",
+            "version": "0.8.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/queue-interop/queue-interop.git",
+                "reference": "752db86fee6d9fd11d2e34191afe212c64b96fa7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/queue-interop/queue-interop/zipball/752db86fee6d9fd11d2e34191afe212c64b96fa7",
+                "reference": "752db86fee6d9fd11d2e34191afe212c64b96fa7",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^7.1.3 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^5.5 || ^6.0 || ^7.0 || ^8.0 || ^9.0",
+                "queue-interop/queue-spec": "^0.6@dev"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "0.7-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Interop\\Queue\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "description": "Promoting the interoperability of MQs objects. Based on Java JMS",
+            "homepage": "https://github.com/queue-interop/queue-interop",
+            "keywords": [
+                "MQ",
+                "jms",
+                "message queue",
+                "messaging",
+                "queue"
+            ],
+            "support": {
+                "issues": "https://github.com/queue-interop/queue-interop/issues",
+                "source": "https://github.com/queue-interop/queue-interop/tree/0.8.2"
+            },
+            "time": "2025-02-21T08:24:49+00:00",
+            "published-time": "2025-02-21T08:25:13+00:00"
         },
         {
             "name": "react/promise",

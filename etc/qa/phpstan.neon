@@ -4,3 +4,6 @@ parameters:
 		- ../../etc
 		- ../../src
 		- ../../tests
+	excludePaths:
+		# Fixtures hold the very code the rules exist to catch
+		- ../../tests/Fixtures

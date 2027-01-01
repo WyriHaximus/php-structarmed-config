@@ -17,6 +17,12 @@
     "minCoveredMsi": 100,
     "ignoreMsiWithNoMutations": true,
     "mutators": {
-        "@default": true
+        "@default": true,
+        "FalseValue": {
+            // Leaving classes alone that PHP has not loaded yet: those that it has to autoload never come with PHP
+            "ignoreSourceCodeByRegex": [
+                ".*class_exists\\(\\$dependency, false\\) \\|\\| interface_exists\\(\\$dependency, false\\).*"
+            ]
+        }
     }
 }
