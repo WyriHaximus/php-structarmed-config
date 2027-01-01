@@ -911,6 +911,8 @@ create_intl_date_formatter
 create_intl_timezone
 create_symbolic_link
 create_temporary_file
+cron-attributes
+cron-contracts
 crypt
 ctype_alnum
 ctype_alpha
@@ -1965,6 +1967,7 @@ key_exists
 keys
 krsort
 ksort
+kubernetes-contracts
 last
 last_key
 last_key_opt
@@ -2076,6 +2079,7 @@ mailparse_msg_parse_file
 mailparse_stream_encode
 main
 makefiles
+mammatus
 manifest
 map
 map_keys
@@ -2842,6 +2846,9 @@ pull
 pull_with_key
 putenv
 qa-tooling-wrapper
+queue-attributes
+queue-contracts
+queue-interop
 quoted_printable_decode
 quoted_printable_encode
 quotemeta
