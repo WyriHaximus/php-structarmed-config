@@ -1,0 +1,53 @@
+{
+    "name": "wyrihaximus/structarmed-config",
+    "description": "🏛️ StructArmed configuration tooling",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Cees-Jan Kiewiet",
+            "email": "ceesjank@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.4",
+        "boundwize/structarmed": "^0.25.3"
+    },
+    "require-dev": {
+        "wyrihaximus/makefiles": "^0.16.4",
+        "wyrihaximus/qa-tooling-wrapper": "^2.9.0",
+        "wyrihaximus/rector-config": "^1.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "WyriHaximus\\StructArmed\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WyriHaximus\\Tests\\StructArmed\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/package-versions-deprecated": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "ergebnis/composer-normalize": true,
+            "icanhazstring/composer-unused": true,
+            "infection/extension-installer": true,
+            "phpstan/extension-installer": true,
+            "wyrihaximus/makefiles": true
+        },
+        "platform": {
+            "php": "8.4.13"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "make on-install-or-update || true"
+        ],
+        "post-update-cmd": [
+            "make on-install-or-update || true"
+        ]
+    }
+}
