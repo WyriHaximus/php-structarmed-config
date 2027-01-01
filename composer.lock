@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "50adf02511a1ce0cbd31b3434dc7b00e",
+    "content-hash": "e158c5d55c84157627a281170736f15f",
     "packages": [
         {
             "name": "boundwize/jsonrecast",
@@ -10855,34 +10855,35 @@
         },
         {
             "name": "wyrihaximus/qa-tooling-wrapper",
-            "version": "2.9.0",
+            "version": "3.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WyriHaximus/php-qa-tooling-wrapper.git",
-                "reference": "1f0afd40736880442b164c57c90ce5a221a19574"
+                "reference": "1ace5e0e4d831d3a2b47d483f673ce7f55847f6b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WyriHaximus/php-qa-tooling-wrapper/zipball/1f0afd40736880442b164c57c90ce5a221a19574",
-                "reference": "1f0afd40736880442b164c57c90ce5a221a19574",
+                "url": "https://api.github.com/repos/WyriHaximus/php-qa-tooling-wrapper/zipball/1ace5e0e4d831d3a2b47d483f673ce7f55847f6b",
+                "reference": "1ace5e0e4d831d3a2b47d483f673ce7f55847f6b",
                 "shasum": ""
             },
             "require": {
+                "boundwize/structarmed": "^0.25.3",
                 "ergebnis/composer-normalize": "^2.59.0",
                 "ergebnis/phpunit-slow-test-detector": "^2.29.0",
                 "icanhazstring/composer-unused": "^0.9.9",
-                "infection/infection": "^0.35.15",
+                "infection/infection": "^0.35.16",
                 "maglnet/composer-require-checker": "^4.17.0",
                 "mockery/mockery": "^1.6.15",
                 "php": "^8.4",
-                "php-parallel-lint/php-console-highlighter": "^1.0.0",
+                "php-parallel-lint/php-console-highlighter": "^1.0.1",
                 "php-parallel-lint/php-parallel-lint": "^1.4.0",
-                "phpstan/phpstan": "^2.4.0",
-                "phpunit/phpunit": "^13.5.2",
-                "rector/rector": "^2.9.4",
+                "phpstan/phpstan": "^2.4.1",
+                "phpunit/phpunit": "^13.5.7",
+                "rector/rector": "^2.9.8",
                 "roave/backward-compatibility-check": "^8.27.0",
                 "shipmonk/coverage-guard": "^1.2.0",
-                "squizlabs/php_codesniffer": "^4.0.4",
+                "squizlabs/php_codesniffer": "^4.0.5",
                 "wyrihaximus/coding-standard": "^4.6.0"
             },
             "conflict": {
@@ -10895,7 +10896,7 @@
                 "sanmai/pipeline": "<7.9"
             },
             "require-dev": {
-                "wyrihaximus/makefiles": "^0.16.2"
+                "wyrihaximus/makefiles": "^0.16.4"
             },
             "type": "library",
             "extra": {
@@ -10921,7 +10922,7 @@
             "description": "🌯 QA tooling wrapper for `wyrihaximus/test-utilities`",
             "support": {
                 "issues": "https://github.com/WyriHaximus/php-qa-tooling-wrapper/issues",
-                "source": "https://github.com/WyriHaximus/php-qa-tooling-wrapper/tree/2.9.0"
+                "source": "https://github.com/WyriHaximus/php-qa-tooling-wrapper/tree/3.0.0"
             },
             "funding": [
                 {
@@ -10929,8 +10930,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-13T07:22:07+00:00",
-            "published-time": "2026-12-13T07:22:50+00:00"
+            "time": "2027-01-01T15:03:24+00:00",
+            "published-time": "2027-01-01T15:04:22+00:00"
         },
         {
             "name": "wyrihaximus/rector-config",
